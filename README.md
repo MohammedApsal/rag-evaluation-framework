@@ -1,5 +1,7 @@
 # HR RAG Evaluation & Trust Assurance
 
+**[Open live demo on Streamlit](https://apsal-rag-framework.streamlit.app/)**
+
 An end-to-end **Retrieval-Augmented Generation (RAG) evaluation project** focused on evaluating the reliability of an HR policy question-answering system.
 
 The project goes beyond building a RAG pipeline. It evaluates individual components of the system—including **retrieval, context sufficiency, groundedness, retry behavior, answer relevance, and completeness**—and investigates how failures propagate across the pipeline.
