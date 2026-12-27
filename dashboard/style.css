@@ -1,0 +1,27 @@
+[data-testid="stMainBlockContainer"]{max-width:1120px;padding:3.8rem 1.35rem 2.5rem}
+[data-testid="stHeader"]{height:3rem;background:transparent}
+h2,h3{letter-spacing:-.04em}
+.hero{background:#152445;color:white;display:flex;align-items:center;justify-content:space-between;gap:1.2rem;padding:28px 34px;border-radius:17px;overflow:hidden}
+.kicker{font:600 12px monospace;letter-spacing:.14em;color:#90d8fa}
+.hero .title{font:700 clamp(28px,4.3vw,47px)/1.1 system-ui;letter-spacing:-.055em;margin:10px 0 9px}
+.hero .desc{font-size:16px;color:#d3ddf2;line-height:1.45}
+.matrix{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;transform:rotate(-9deg);padding-right:10px}
+.matrix i{width:14px;height:14px;border-radius:4px}
+[data-baseweb="tab-list"]{gap:24px}
+[data-baseweb="tab"] p{font-size:16px;font-weight:600}
+[data-baseweb="tab-highlight"]{background:#5487ee}
+[data-baseweb="tab"][aria-selected=true]{color:#5487ee}
+button[kind="primary"],button[kind="primaryFormSubmit"]{background:#325fcc;border-color:#325fcc;color:white}
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(4,1fr);margin-top:3px}
+.tile{border:1px solid #8b94a547;padding:16px 19px;border-radius:13px}
+.tile b{display:block;font:650 32px/1.33 system-ui;letter-spacing:-.04em;margin:4px 0}
+.tile span{font-size:14px;font-weight:600}
+.tile small{font-size:13px;opacity:.76}
+.tile:first-child{background:#325fcc;color:white;border-color:#325fcc}
+.labels{display:flex;gap:18px;font-size:13px;margin:4px 0 12px}
+.labels i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.chartrow{border-top:1px solid #8b94a537;display:grid;grid-template-columns:minmax(110px,33%) 1fr;align-items:center;padding:9px 0;gap:10px;font-size:.91rem;line-height:1.2}
+.series{display:grid;grid-template-columns:auto 45px;align-items:center;text-align:right;font-size:12px;gap:6px;font-variant-numeric:tabular-nums}
+.track{height:8px;border-radius:3px;background:#8496bd24}
+.track div{height:100%;border-radius:3px}
+@media(max-width:760px){.matrix{display:none}.hero{padding:23px 19px}.tiles{grid-template-columns:repeat(2,1fr);gap:8px}.tile{padding:11px}.tile b{font-size:26px}.hero .desc{font-size:14px}[data-baseweb="tab-list"]{gap:12px}[data-baseweb="tab"] p{font-size:14px}[data-testid="stMainBlockContainer"]{padding:3.5rem 1rem 2rem}}

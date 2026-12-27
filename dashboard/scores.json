@@ -1,0 +1,262 @@
+{
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "passages": [
+    "Annual Leave. Employees receive 24 days of annual leave per calendar year. Unused annual leave can be carried forward up to a maximum of 5 days into the following year.",
+    "Sick Leave. Employees receive 12 days of paid sick leave per calendar year. A medical certificate is required when an employee takes more than 2 consecutive working days of sick leave.",
+    "Remote Work. Employees may work remotely up to 2 days per week with prior approval from their manager. Remote work is not permitted during an employee's probation period.",
+    "Parental Leave. Eligible employees are entitled to 16 weeks of paid parental leave following the birth or adoption of a child.",
+    "Expense Reimbursement. Employees must submit business expense claims within 30 days of the expense. Claims require receipts and manager approval."
+  ],
+  "questions": [
+    "How many unused annual leave days can I carry forward?",
+    "Do I need a medical certificate after three days of sick leave?",
+    "What is the company's work-from-home policy?",
+    "What does the parental leave policy provide?",
+    "What is the company's expense reimbursement policy?",
+    "What happens to my leftover holidays at the end of the year?",
+    "When do I need to provide a doctor's certificate for sick leave?",
+    "Am I allowed to work remotely?",
+    "How much paid parental leave can an employee take?",
+    "How do I claim reimbursement for a work expense?",
+    "Can I carry forward sick leave into next year?",
+    "Can I work from another country while on vacation?",
+    "Can grandparents take parental leave under this policy?",
+    "Can the company reimburse my personal vacation expenses?",
+    "How many public holidays are there this year?",
+    "What is the company's health insurance coverage?",
+    "What is the employee dress code?",
+    "When will employees receive their annual salary increment?",
+    "Does the company provide free meals to employees?",
+    "Do unused sick leave days carry forward like annual leave?",
+    "Do I need manager approval to take sick leave?",
+    "Can annual leave be taken while working remotely?",
+    "Can parental leave be carried forward to the next year?",
+    "I work remotely. Within how many days must I submit a business expense claim?",
+    "I currently work remotely. How many weeks of paid parental leave are eligible employees entitled to?",
+    "Can a new employee on probation work remotely?",
+    "Can I work remotely from another country?",
+    "If I have unused annual leave, can I work remotely two days per week with manager approval?",
+    "Can employees work from home two days a week?",
+    "Can I work remotely if my manager approves it?",
+    "If I have been sick for three consecutive working days, do I need a medical certificate?"
+  ],
+  "scores": [
+    [
+      0.8427181824399923,
+      0.5430997480591614,
+      0.2970316417972078,
+      0.4458674078817372,
+      0.32561796114984176
+    ],
+    [
+      0.33170200390179827,
+      0.7574040502157792,
+      0.17208290990617098,
+      0.3772067440878276,
+      0.170043356649776
+    ],
+    [
+      0.23345803792409825,
+      0.17054863179253762,
+      0.3969933554002828,
+      0.23061544223559236,
+      0.21249198458907603
+    ],
+    [
+      0.3943032738432142,
+      0.32597393142150766,
+      0.2451515475428403,
+      0.7056888980704044,
+      0.1037417115044217
+    ],
+    [
+      0.21148314053436984,
+      0.14959534303468502,
+      0.04720608724827964,
+      0.16982573321106875,
+      0.5771232256731227
+    ],
+    [
+      0.42245040644726206,
+      0.26438365368322536,
+      0.03565590216945541,
+      0.21318732788775582,
+      0.1523744843099132
+    ],
+    [
+      0.2914321029706176,
+      0.691894547666714,
+      0.07573674002118362,
+      0.33565192760935,
+      0.19281009483588185
+    ],
+    [
+      0.07008530407415567,
+      0.14304179548055862,
+      0.6478827191824481,
+      0.14226958142669585,
+      -0.004276658448442744
+    ],
+    [
+      0.4814617243150664,
+      0.4430759630931156,
+      0.29655233660207325,
+      0.7895514415354963,
+      0.2296891916557832
+    ],
+    [
+      0.1666233114696618,
+      0.17863781856941197,
+      0.11563852579348244,
+      0.16709229050540192,
+      0.69136218950634
+    ],
+    [
+      0.4597084534633733,
+      0.6104258759384222,
+      0.15683631576229987,
+      0.33131899351804395,
+      0.1945107833836275
+    ],
+    [
+      0.2218211670517506,
+      0.24743969559365428,
+      0.4221580118499997,
+      0.2538523876961521,
+      0.043964781673475735
+    ],
+    [
+      0.321300873567132,
+      0.24606336053592026,
+      0.2436892514036901,
+      0.6343467906635736,
+      0.062160525157285415
+    ],
+    [
+      0.3016939587224061,
+      0.22922620685204442,
+      0.1591924158567095,
+      0.23071390192363217,
+      0.5460489930596859
+    ],
+    [
+      0.3813095748168237,
+      0.2577744459772682,
+      0.05637697350238437,
+      0.13365619910716747,
+      0.11385444913802252
+    ],
+    [
+      0.056853419152571014,
+      0.22884877415244365,
+      -0.0226758539132747,
+      0.10881448105467402,
+      0.13691251148585631
+    ],
+    [
+      0.18863144147808122,
+      0.22845190192696957,
+      0.21907040630913363,
+      0.17347998756325556,
+      0.17745321288156007
+    ],
+    [
+      0.37672492586934647,
+      0.3196670469629601,
+      0.2029726816459011,
+      0.2685051829510035,
+      0.21352634249141852
+    ],
+    [
+      0.1654974894028961,
+      0.21288992931763392,
+      0.20085241697788742,
+      0.1929455656198638,
+      0.17661409458334998
+    ],
+    [
+      0.6811706792607004,
+      0.6943963534310402,
+      0.2417562729825874,
+      0.42698326949281507,
+      0.2499329162997456
+    ],
+    [
+      0.35311537066245935,
+      0.5964048944803335,
+      0.22766295510170798,
+      0.3267626369980493,
+      0.2469395705777593
+    ],
+    [
+      0.5352985268482856,
+      0.42751740667742444,
+      0.637312143515814,
+      0.42166103000616745,
+      0.14536248910223562
+    ],
+    [
+      0.47424538635340807,
+      0.34446073531234317,
+      0.2266465711066519,
+      0.7078627830882919,
+      0.10924864587864891
+    ],
+    [
+      0.32292239039592957,
+      0.31379437120196507,
+      0.4691702617628152,
+      0.2567467340437708,
+      0.7569447264023236
+    ],
+    [
+      0.4929077073312386,
+      0.4535151215720701,
+      0.5112650211278861,
+      0.8026125750241874,
+      0.22642594581697553
+    ],
+    [
+      0.1318147699268954,
+      0.17350092703633968,
+      0.7280808290651208,
+      0.2332742458981391,
+      0.053410443381987645
+    ],
+    [
+      0.047431160490697025,
+      0.083860636632169,
+      0.4989259203841767,
+      0.13367569473210653,
+      -0.018764481160641725
+    ],
+    [
+      0.5650273713900286,
+      0.4170980874155772,
+      0.6940134334718926,
+      0.39854494035445887,
+      0.2227241159488716
+    ],
+    [
+      0.38103741278404113,
+      0.36844954690154486,
+      0.6439529156876892,
+      0.3256697054061866,
+      0.16663067764555292
+    ],
+    [
+      0.06357663396336291,
+      0.08105586026504488,
+      0.6145871201031037,
+      0.12453401999992425,
+      0.12777145021276065
+    ],
+    [
+      0.23028695021501092,
+      0.6883753310477282,
+      0.16689152536642723,
+      0.20114128794119507,
+      0.14206048674090163
+    ]
+  ]
+}
